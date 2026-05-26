@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
+*.log
+.env
+.env.*.local
+*.tsbuildinfo
+ios/Pods/
+android/.gradle/
+android/build/
